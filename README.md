@@ -6,12 +6,11 @@ This repository contains my submission for **Task 1** of the **SWYNEX VLSI Inter
 ## Repository Contents
 * `practice-data (1).csv` - Practice dataset used for task verification.
 * `validation-template.csv` - Output and validation results template.
-* *(Add your Verilog `.v` or testbench filenames here once uploaded)*
 
 ## Objective & Approach
-* **Goal:** [Briefly state what Task 1 asked you to design, verify, or analyze]
-* **Tools Used:** [e.g., Verilog HDL, EDA Playground / ModelSim / Vivado]
-* **Summary of Work:** [Briefly describe the logic implemented or data validated]
+* **Goal:** Complete the initial VLSI data verification and validation task for the SWYNEX internship.
+* **Tools Used:** Verilog HDL, Coddy, GitHub, and CSV Validation Tools.
+* **Summary of Work:** Analyzed the provided practice dataset and populated the verified outputs into the validation template.
 
 ## Conclusion
 Task 1 has been completed and verified against the provided template.
